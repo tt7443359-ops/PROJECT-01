@@ -1,0 +1,58 @@
+body{margin: 0px;}
+.container{
+    width: 1200px;
+    margin: 0 auto;
+}
+.left{float: left;}
+.right{float: right;}
+.clear{clear: both;}
+.brading{width: 500px;}
+.nav{width: 700px;}
+.brading .title{
+    color: #4073de;
+    font-size: 35px;
+}
+nav ul {
+    margin: 0px;
+}
+nav ul li{
+    float: left;
+    list-style: none;
+    padding: 25px 13px;
+}
+.nav ul li:hover{
+    background-color: #4b5de0;
+}
+.nav ul li:hover a{
+    color: white;
+}
+.nav ul li a{
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    color: black;
+}
+#slider img{
+    width: 100%;
+}
+.box{
+    width: 25%;
+}
+.box-content{
+    padding: 0px 15px;
+}
+.box-content div{
+    padding: 15px;
+}
+.box-content div .title{
+    font-size: 35px;
+    color: white;
+}
+.box-content div p{
+    color: white;
+    font-size: 20px; 
+}
+.bg-01{
+    background: rgb(255,174,1);
+    background: linear-gradient(0deg, rgba(255,174,135,21,1) 0%, rgba(255,174,1,1));
+}
