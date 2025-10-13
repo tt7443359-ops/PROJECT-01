@@ -3,6 +3,11 @@ body{margin: 0px;}
     width: 1200px;
     margin: 0 auto;
 }
+#feature-new{
+    margin-top: -124px;
+    z-index: 999;
+    position: sticky;
+}
 .left{float: left;}
 .right{float: right;}
 .clear{clear: both;}
@@ -56,3 +61,88 @@ nav ul li{
     background: rgb(255,174,1);
     background: linear-gradient(0deg, rgba(255,174,135,21,1) 0%, rgba(255,174,1,1));
 }
+#news {margin-top: 30px;}
+.news .box{
+    width: 50%;
+    padding-bottom: 30px;
+}
+.news .box-content img{
+    width: 100%;
+}
+.box-content.box-content-text{
+    background-color: #434343;
+    padding: 50px;
+    min-height: 335px;
+}
+.news .box-content .title{
+    font-size: 30px;
+}
+.news .box-content button{
+    background-color:#833AB4;
+    background: linear-gradient(90deg, rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 50%, rgba(252, 176, 69, 1) 100%);
+    padding: 10px 15px;
+    border-width: 0px;
+}
+.news .box-content button a{
+    color: white;
+    text-decoration: 18px ;
+}
+#new2{
+    background-image: url(img/banner2.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#new2 .box{width: 50%;}
+#new2 .box .box-content{ padding: 15px;}
+#new2 .box-content-text{
+    padding: 50px;
+    background-color: #e0127c7c;
+    min-height: 300px;
+}
+#new2 .box button{
+    padding: 10px 20px;
+    border-width: 0px; 
+}
+#news3{
+    padding-top:30px;
+}
+#news3 .box-content .box-content-text{
+    background: #FFF401;
+    background: linear-gradient(90deg, rgba(255, 244, 1, 1) 0%, rgba(255, 21, 21, 1) 100%);
+}
+#news3 ul, #news3 ul li{
+    margin: 0px;
+}
+#news3 ul li{
+    padding-left: 15px;
+    font-size: 20px;
+    color: white;
+}
+#news3 ul{
+    list-style-image: url(img/list-style.png);
+}
+.box-review{
+    width: 25%;
+}
+.box-review .box-review-content{
+   /* padding: 15px;*/
+    margin-top: 100px;
+}
+.box-review .box-review-content .box-review-text{
+    background-color: #f3f3f3;
+    padding: 15px;
+}
+.box-review-text p span{
+    color: #ff6300;
+    font-size: 25px;
+}
+.box-review .img img{
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+}
+.box-review .img{
+    text-align: center;
+    margin-top: -100px;
+}
+
